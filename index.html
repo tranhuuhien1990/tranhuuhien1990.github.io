@@ -1,1 +1,198 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"/><link rel="icon" href="/favicon.ico"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="theme-color" content="#000000"/><meta name="description" content="Web site created using create-react-app"/><link rel="apple-touch-icon" href="/logo192.png"/><link rel="manifest" href="/manifest.json"/><title>React App</title><script defer="defer" src="/static/js/main.a65a5b66.js"></script><link href="/static/css/main.afaa5bbf.css" rel="stylesheet"></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id="root"></div></body></html>
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lý lịch (khoa học) - Trần Hữu Hiền</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 antialiased">
+    <div class="min-h-screen py-10 px-4">
+        <div class="w-full bg-white shadow-lg rounded-xl px-8 py-10">
+            <!-- Tiêu đề chính -->
+            <header class="border-b pb-4 mb-6">
+                <h1 class="text-2xl font-bold text-center tracking-wide uppercase">
+                    Lý lịch (khoa học)
+                </h1>
+            </header>
+
+            <!-- I. Thông tin cá nhân -->
+            <section class="mb-8">
+                <h2 class="text-lg font-semibold mb-3 flex items-center gap-2">
+                    <span class="w-1 h-5 bg-blue-600 rounded"></span>
+                    <span>I. Thông tin cá nhân</span>
+                </h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm md:text-base">
+                    <div>
+                        <span class="font-semibold">Họ và tên:</span>
+                        <span> Trần Hữu Hiền</span>
+                    </div>
+                    <div>
+                        <span class="font-semibold">Giới tính:</span>
+                        <span> Nam</span>
+                    </div>
+
+                    <div>
+                        <span class="font-semibold">Ngày sinh:</span>
+                        <span> 29/08/1990</span>
+                    </div>
+
+                    <div>
+                        <span class="font-semibold">Dân tộc:</span>
+                        <span> Kinh</span>
+                    </div>
+
+                    <div>
+                        <span class="font-semibold">Quê quán:</span>
+                        <span> Xã Cờ Đỏ, Thành phố Cần Thơ</span>
+                    </div>
+
+                    <div>
+                        <span class="font-semibold">Điện thoại:</span>
+                        <a href="tel:0907428005" class="text-blue-600 hover:underline">
+                            0907428005
+                        </a>
+                    </div>
+
+                    <div>
+                        <span class="font-semibold">Trình độ chuyên môn:</span>
+                        <span> Kỹ sư Công nghệ thông tin</span>
+                    </div>
+
+                    <div>
+                        <span class="font-semibold">Chức danh nghề nghiệp:</span>
+                        <span> Chuyên viên (Lập trình viên)</span>
+                    </div>
+
+                    <div>
+                        <span class="font-semibold">Cơ quan công tác:</span>
+                        <span> Trung tâm Công nghệ Phần mềm Trường Đại học Cần Thơ (CUSC)</span>
+                    </div>
+
+                    <div>
+                        <span class="font-semibold">Mạng xã hội:</span>
+                        <a target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/tranhuuhien1990" class="text-blue-600 hover:underline">
+                            Facebook
+                        </a>
+                        <span> / </span>
+                        <a target="_blank" rel="noopener noreferrer" href="https://github.com/tranhuuhien1990" class="text-blue-600 hover:underline">
+                            GitHub
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- II. Quá trình đào tạo -->
+            <section class="mb-8">
+                <h2 class="text-lg font-semibold mb-4 flex items-center gap-2">
+                    <span class="w-1 h-5 bg-blue-600 rounded"></span>
+                    <span>II. Quá trình đào tạo</span>
+                </h2>
+
+                <ol class="space-y-2 list-[lower-alpha] list-outside pl-5 text-sm md:text-base">
+                    <li>
+                        <b>Đại học (12/2018 - 12/2021):</b>
+                        Kỹ sư Công nghệ thông tin, tại Trường Đại học Cần Thơ.
+                    </li>
+                    <li>
+                        <b>Cao đẳng (11/2015 - 09/2017):</b>
+                        Quản trị mạng, tại Trường Cao đẳng Nghề CNTT iSpace Cần Thơ.
+                    </li>
+                    <li>
+                        <b>Trung học phổ thông (2006 - 2008):</b>
+                        Trường THPT Hà Huy Giáp.
+                    </li>
+                </ol>
+            </section>
+
+            <!-- III. Quá trình công tác -->
+            <section class="mb-8">
+                <h2 class="text-lg font-semibold mb-4 flex items-center gap-2">
+                    <span class="w-1 h-5 bg-blue-600 rounded"></span>
+                    <span>III. Quá trình công tác</span>
+                </h2>
+
+                <div class="overflow-x-auto">
+                    <table class="min-w-full border border-gray-200 text-sm md:text-base">
+                        <thead class="bg-gray-100">
+                            <tr>
+                                <th class="border border-gray-200 px-3 py-2 font-semibold text-center">
+                                    Từ tháng, năm đến tháng, năm
+                                </th>
+                                <th class="border border-gray-200 px-3 py-2 font-semibold text-center">
+                                    Đơn vị công tác
+                                </th>
+                                <th class="border border-gray-200 px-3 py-2 font-semibold text-center">
+                                    Chức danh / Vị trí
+                                </th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="hover:bg-gray-50">
+                                <td class="border border-gray-200 px-3 py-2 text-center">
+                                    2009 - 2015
+                                </td>
+                                <td class="border border-gray-200 px-3 py-2 text-center">
+                                    Hoạt động cá nhân
+                                </td>
+                                <td class="border border-gray-200 px-3 py-2 text-center">
+                                    Lao động tự do
+                                </td>
+                            </tr>
+
+                            <tr class="hover:bg-gray-50">
+                                <td class="border border-gray-200 px-3 py-2 text-center">
+                                    12/2017 - 12/2021
+                                </td>
+                                <td class="border border-gray-200 px-3 py-2 text-center">
+                                    Trung tâm Công nghệ Phần mềm Trường Đại học Cần Thơ (CUSC)
+                                </td>
+                                <td class="border border-gray-200 px-3 py-2 text-center">
+                                    Chuyên viên Cao đẳng (Lập trình viên)
+                                </td>
+                            </tr>
+
+                            <tr class="hover:bg-gray-50">
+                                <td class="border border-gray-200 px-3 py-2 text-center">
+                                    12/2021 - nay
+                                </td>
+                                <td class="border border-gray-200 px-3 py-2 text-center">
+                                    Trung tâm Công nghệ Phần mềm Trường Đại học Cần Thơ (CUSC)
+                                </td>
+                                <td class="border border-gray-200 px-3 py-2 text-center">
+                                    Chuyên viên (Lập trình viên)
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- IV. Sở trường & Kinh nghiệm -->
+            <section class="mb-8">
+                <h2 class="text-lg font-semibold mb-4 flex items-center gap-2">
+                    <span class="w-1 h-5 bg-blue-600 rounded"></span>
+                    <span>IV. Sở trường &amp; Kinh nghiệm</span>
+                </h2>
+
+                <ul class="space-y-1.5 list-disc list-outside pl-5 text-sm md:text-base">
+                    <li>
+                        <span class="font-semibold">Sở trường công tác:</span>
+                        Lập trình viên
+                    </li>
+                    <li>
+                        <span class="font-semibold">Công việc đã làm lâu nhất:</span>
+                        Lập trình viên tại Trung tâm Công nghệ Phần mềm Trường Đại học Cần Thơ (từ 12/2017 đến nay)
+                    </li>
+                    <li>
+                        <span class="font-semibold">Chuyên ngành đào tạo:</span>
+                        Công nghệ thông tin, Quản trị mạng
+                    </li>
+                </ul>
+            </section>
+        </div>
+    </div>
+</body>
+</html>
