@@ -12,58 +12,69 @@
     <div class="min-h-screen py-10 px-4">
         <div class="w-full bg-white shadow-lg rounded-xl px-8 py-10">
             <!-- Tiêu đề chính -->
-            <header class="border-b pb-4 mb-6">
-                <h1 class="text-2xl font-bold text-center tracking-wide uppercase">
+            <header class="border-b pb-4 mb-6 flex flex-col sm:flex-row items-center justify-between gap-3">
+                <div class="hidden sm:block sm:w-24"></div>
+                <h1 data-i18n="pageTitle" class="text-2xl font-bold text-center tracking-wide uppercase">
                     Lý lịch (khoa học)
                 </h1>
+                <div class="inline-flex rounded-lg border border-gray-200 bg-gray-50 p-0.5 text-xs font-semibold">
+                    <button id="btn-vi" type="button" onclick="setLanguage('vi')"
+                        class="px-2.5 py-1 rounded-md transition-colors bg-blue-600 text-white">
+                        VI
+                    </button>
+                    <button id="btn-en" type="button" onclick="setLanguage('en')"
+                        class="px-2.5 py-1 rounded-md transition-colors text-gray-600 hover:text-gray-900">
+                        EN
+                    </button>
+                </div>
             </header>
 
             <!-- I. Thông tin cá nhân -->
             <section class="mb-8">
                 <h2 class="text-lg font-semibold mb-3 flex items-center gap-2">
                     <span class="w-1 h-5 bg-blue-600 rounded"></span>
-                    <span>I. Thông tin cá nhân</span>
+                    <span data-i18n="sec1Title">I. Thông tin cá nhân</span>
                 </h2>
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm md:text-base">
                     <div>
-                        <span class="font-semibold">Họ và tên:</span>
-                        <span> Trần Hữu Hiền</span>
+                        <span class="font-semibold" data-i18n="labelName">Họ và tên:</span>
+                        <span data-i18n="valName"> Trần Hữu Hiền</span>
                     </div>
                     <div>
-                        <span class="font-semibold">Giới tính:</span>
-                        <span> Nam</span>
+                        <span class="font-semibold" data-i18n="labelGender">Giới tính:</span>
+                        <span data-i18n="valGender"> Nam</span>
                     </div>
 
                     <div>
-                        <span class="font-semibold">Dân tộc:</span>
+                        <span class="font-semibold" data-i18n="labelEthnicity">Dân tộc:</span>
                         <span> Kinh</span>
                     </div>
 
                     <div>
-                        <span class="font-semibold">Điện thoại:</span>
+                        <span class="font-semibold" data-i18n="labelPhone">Điện thoại:</span>
                         <a href="tel:0907428005" class="text-blue-600 hover:underline">
                             0907428005
                         </a>
                     </div>
 
                     <div>
-                        <span class="font-semibold">Trình độ chuyên môn:</span>
-                        <span> Kỹ sư Công nghệ thông tin</span>
+                        <span class="font-semibold" data-i18n="labelQualification">Trình độ chuyên môn:</span>
+                        <span data-i18n="valQualification"> Kỹ sư Công nghệ thông tin</span>
                     </div>
 
                     <div>
-                        <span class="font-semibold">Chức danh nghề nghiệp:</span>
-                        <span> Chuyên viên (Lập trình viên)</span>
+                        <span class="font-semibold" data-i18n="labelJobTitle">Chức danh nghề nghiệp:</span>
+                        <span data-i18n="valJobTitle"> Chuyên viên (Lập trình viên)</span>
                     </div>
 
                     <div>
-                        <span class="font-semibold">Cơ quan công tác:</span>
-                        <span> Trung tâm Công nghệ Phần mềm Trường Đại học Cần Thơ (CUSC)</span>
+                        <span class="font-semibold" data-i18n="labelOrg">Cơ quan công tác:</span>
+                        <span data-i18n="valOrg"> Trung tâm Công nghệ Phần mềm Trường Đại học Cần Thơ (CUSC)</span>
                     </div>
 
                     <div>
-                        <span class="font-semibold">Mạng xã hội:</span>
+                        <span class="font-semibold" data-i18n="labelSocial">Mạng xã hội:</span>
                         <a target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/tranhuuhien1990"
                             class="text-blue-600 hover:underline">
                             Facebook
@@ -81,23 +92,23 @@
             <section class="mb-8">
                 <h2 class="text-lg font-semibold mb-4 flex items-center gap-2">
                     <span class="w-1 h-5 bg-blue-600 rounded"></span>
-                    <span>II. Quá trình đào tạo</span>
+                    <span data-i18n="sec2Title">II. Quá trình đào tạo</span>
                 </h2>
 
                 <ol class="space-y-2 list-[lower-alpha] list-outside pl-5 text-sm md:text-base">
-                    <li>
+                    <li data-i18n-html="edu1">
                         <b>Đại học (12/2018 - 12/2021):</b>
                         Kỹ sư Công nghệ thông tin, tại Trường Đại học Cần Thơ.
                     </li>
-                    <li>
+                    <li data-i18n-html="edu2">
                         <b>Cao đẳng (11/2015 - 09/2017):</b>
                         Quản trị mạng, tại Trường Cao đẳng Nghề CNTT iSpace Cần Thơ.
                     </li>
-                    <li>
+                    <li data-i18n-html="edu3">
                         <b>Đại học (2008 - 2012):</b>
                         Tài chính Ngân hàng, tại Trường Đại học Cần Thơ.
                     </li>
-                    <li>
+                    <li data-i18n-html="edu4">
                         <b>Trung học phổ thông (2005 - 2008):</b>
                         Lớp 10 - Lớp 12, tại Trường THPT Hà Huy Giáp.
                     </li>
@@ -108,20 +119,20 @@
             <section class="mb-8">
                 <h2 class="text-lg font-semibold mb-4 flex items-center gap-2">
                     <span class="w-1 h-5 bg-blue-600 rounded"></span>
-                    <span>III. Quá trình công tác</span>
+                    <span data-i18n="sec3Title">III. Quá trình công tác</span>
                 </h2>
 
                 <div class="overflow-x-auto">
                     <table class="min-w-full border border-gray-200 text-sm md:text-base">
                         <thead class="bg-gray-100">
                             <tr>
-                                <th class="border border-gray-200 px-3 py-2 font-semibold text-center">
+                                <th data-i18n="workColPeriod" class="border border-gray-200 px-3 py-2 font-semibold text-center">
                                     Từ tháng, năm đến tháng, năm
                                 </th>
-                                <th class="border border-gray-200 px-3 py-2 font-semibold text-center">
+                                <th data-i18n="workColOrg" class="border border-gray-200 px-3 py-2 font-semibold text-center">
                                     Đơn vị công tác
                                 </th>
-                                <th class="border border-gray-200 px-3 py-2 font-semibold text-center">
+                                <th data-i18n="workColRole" class="border border-gray-200 px-3 py-2 font-semibold text-center">
                                     Chức danh / Vị trí
                                 </th>
                             </tr>
@@ -131,10 +142,10 @@
                                 <td class="border border-gray-200 px-3 py-2 text-center">
                                     2003 - 2015
                                 </td>
-                                <td class="border border-gray-200 px-3 py-2 text-center">
+                                <td data-i18n="work1Org" class="border border-gray-200 px-3 py-2 text-center">
                                     Hoạt động cá nhân
                                 </td>
-                                <td class="border border-gray-200 px-3 py-2 text-center">
+                                <td data-i18n="work1Role" class="border border-gray-200 px-3 py-2 text-center">
                                     Lao động tự do
                                 </td>
                             </tr>
@@ -143,22 +154,22 @@
                                 <td class="border border-gray-200 px-3 py-2 text-center">
                                     12/2017 - 12/2021
                                 </td>
-                                <td class="border border-gray-200 px-3 py-2 text-center">
+                                <td data-i18n="cuscName" class="border border-gray-200 px-3 py-2 text-center">
                                     Trung tâm Công nghệ Phần mềm Trường Đại học Cần Thơ (CUSC)
                                 </td>
-                                <td class="border border-gray-200 px-3 py-2 text-center">
+                                <td data-i18n="work2Role" class="border border-gray-200 px-3 py-2 text-center">
                                     Chuyên viên Cao đẳng (Lập trình viên)
                                 </td>
                             </tr>
 
                             <tr class="hover:bg-gray-50">
-                                <td class="border border-gray-200 px-3 py-2 text-center">
+                                <td data-i18n="work3Period" class="border border-gray-200 px-3 py-2 text-center">
                                     12/2021 - nay
                                 </td>
-                                <td class="border border-gray-200 px-3 py-2 text-center">
+                                <td data-i18n="cuscName" class="border border-gray-200 px-3 py-2 text-center">
                                     Trung tâm Công nghệ Phần mềm Trường Đại học Cần Thơ (CUSC)
                                 </td>
-                                <td class="border border-gray-200 px-3 py-2 text-center">
+                                <td data-i18n="work3Role" class="border border-gray-200 px-3 py-2 text-center">
                                     Chuyên viên (Lập trình viên)
                                 </td>
                             </tr>
@@ -171,21 +182,21 @@
             <section class="mb-8">
                 <h2 class="text-lg font-semibold mb-4 flex items-center gap-2">
                     <span class="w-1 h-5 bg-blue-600 rounded"></span>
-                    <span>IV. Sở trường &amp; Kinh nghiệm</span>
+                    <span data-i18n="sec4Title">IV. Sở trường &amp; Kinh nghiệm</span>
                 </h2>
 
                 <ul class="space-y-1.5 list-disc list-outside pl-5 text-sm md:text-base">
                     <li>
-                        <span class="font-semibold">Sở trường công tác:</span>
-                        Lập trình viên
+                        <span class="font-semibold" data-i18n="exp1Label">Sở trường công tác:</span>
+                        <span data-i18n="exp1Val"> Lập trình viên</span>
                     </li>
                     <li>
-                        <span class="font-semibold">Công việc đã làm lâu nhất:</span>
-                        Lập trình viên tại Trung tâm Công nghệ Phần mềm Trường Đại học Cần Thơ (từ 12/2017 đến nay)
+                        <span class="font-semibold" data-i18n="exp2Label">Công việc đã làm lâu nhất:</span>
+                        <span data-i18n="exp2Val"> Lập trình viên tại Trung tâm Công nghệ Phần mềm Trường Đại học Cần Thơ (từ 12/2017 đến nay)</span>
                     </li>
                     <li>
-                        <span class="font-semibold">Chuyên ngành đào tạo:</span>
-                        Công nghệ thông tin, Quản trị mạng
+                        <span class="font-semibold" data-i18n="exp3Label">Chuyên ngành đào tạo:</span>
+                        <span data-i18n="exp3Val"> Công nghệ thông tin, Quản trị mạng</span>
                     </li>
                 </ul>
             </section>
@@ -194,26 +205,26 @@
             <section class="mb-8">
                 <h2 class="text-lg font-semibold mb-4 flex items-center gap-2">
                     <span class="w-1 h-5 bg-blue-600 rounded"></span>
-                    <span>V. Chứng nhận / Chứng chỉ</span>
+                    <span data-i18n="sec5Title">V. Chứng nhận / Chứng chỉ</span>
                 </h2>
 
                 <div class="overflow-x-auto">
                     <table class="min-w-full border border-gray-200 text-sm md:text-base">
                         <thead class="bg-gray-100">
                             <tr>
-                                <th class="border border-gray-200 px-3 py-2 font-semibold text-center w-16">
+                                <th data-i18n="certColNo" class="border border-gray-200 px-3 py-2 font-semibold text-center w-16">
                                     STT
                                 </th>
-                                <th class="border border-gray-200 px-3 py-2 font-semibold text-center">
+                                <th data-i18n="certColProvider" class="border border-gray-200 px-3 py-2 font-semibold text-center">
                                     Đơn vị đào tạo
                                 </th>
-                                <th class="border border-gray-200 px-3 py-2 font-semibold text-center">
+                                <th data-i18n="certColName" class="border border-gray-200 px-3 py-2 font-semibold text-center">
                                     Nội dung đào tạo
                                 </th>
-                                <th class="border border-gray-200 px-3 py-2 font-semibold text-center w-32">
+                                <th data-i18n="certColDate" class="border border-gray-200 px-3 py-2 font-semibold text-center w-32">
                                     Thời gian
                                 </th>
-                                <th class="border border-gray-200 px-3 py-2 font-semibold text-center w-36">
+                                <th data-i18n="certColLink" class="border border-gray-200 px-3 py-2 font-semibold text-center w-36">
                                     Chứng chỉ / Chứng nhận
                                 </th>
                             </tr>
@@ -225,7 +236,9 @@
                                 <td class="border border-gray-200 px-3 py-2">Google AI Professional Certificate</td>
                                 <td class="border border-gray-200 px-3 py-2 text-center">06/2026</td>
                                 <td class="border border-gray-200 px-3 py-2 text-center">
-                                    <a target="_blank" rel="noopener noreferrer" href="https://www.coursera.org/account/accomplishments/specialization/PC513AHD06ME" class="text-blue-600 hover:underline">Chứng nhận<span style="color: red">*</span></a>
+                                    <a target="_blank" rel="noopener noreferrer"
+                                        href="https://www.coursera.org/account/accomplishments/specialization/PC513AHD06ME"
+                                        class="text-blue-600 hover:underline"><span data-i18n="certLinkText">Chứng nhận</span><span style="color: red">*</span></a>
                                 </td>
                             </tr>
                             <tr class="hover:bg-gray-50">
@@ -234,7 +247,9 @@
                                 <td class="border border-gray-200 px-3 py-2">Google Business Intelligence Professional Certificate</td>
                                 <td class="border border-gray-200 px-3 py-2 text-center">06/2026</td>
                                 <td class="border border-gray-200 px-3 py-2 text-center">
-                                    <a target="_blank" rel="noopener noreferrer" href="https://www.coursera.org/account/accomplishments/specialization/98QQJMQJNMLT" class="text-blue-600 hover:underline">Chứng nhận<span style="color: red">*</span></a>
+                                    <a target="_blank" rel="noopener noreferrer"
+                                        href="https://www.coursera.org/account/accomplishments/specialization/98QQJMQJNMLT"
+                                        class="text-blue-600 hover:underline"><span data-i18n="certLinkText">Chứng nhận</span><span style="color: red">*</span></a>
                                 </td>
                             </tr>
                             <tr class="hover:bg-gray-50">
@@ -243,7 +258,9 @@
                                 <td class="border border-gray-200 px-3 py-2">Google Data Analytics Professional Certificate</td>
                                 <td class="border border-gray-200 px-3 py-2 text-center">03/2026</td>
                                 <td class="border border-gray-200 px-3 py-2 text-center">
-                                    <a target="_blank" rel="noopener noreferrer" href="https://www.coursera.org/account/accomplishments/specialization/IA9NDUJ9OQEC" class="text-blue-600 hover:underline">Chứng nhận<span style="color: red">*</span></a>
+                                    <a target="_blank" rel="noopener noreferrer"
+                                        href="https://www.coursera.org/account/accomplishments/specialization/IA9NDUJ9OQEC"
+                                        class="text-blue-600 hover:underline"><span data-i18n="certLinkText">Chứng nhận</span><span style="color: red">*</span></a>
                                 </td>
                             </tr>
                             <tr class="hover:bg-gray-50">
@@ -252,7 +269,9 @@
                                 <td class="border border-gray-200 px-3 py-2">Google IT Automation with Python Professional Certificate</td>
                                 <td class="border border-gray-200 px-3 py-2 text-center">04/2025</td>
                                 <td class="border border-gray-200 px-3 py-2 text-center">
-                                    <a target="_blank" rel="noopener noreferrer" href="https://www.coursera.org/account/accomplishments/specialization/2H6P9WXWJL5E" class="text-blue-600 hover:underline">Chứng nhận<span style="color: red">*</span></a>
+                                    <a target="_blank" rel="noopener noreferrer"
+                                        href="https://www.coursera.org/account/accomplishments/specialization/2H6P9WXWJL5E"
+                                        class="text-blue-600 hover:underline"><span data-i18n="certLinkText">Chứng nhận</span><span style="color: red">*</span></a>
                                 </td>
                             </tr>
                             <tr class="hover:bg-gray-50">
@@ -261,7 +280,9 @@
                                 <td class="border border-gray-200 px-3 py-2">Google AI Essentials</td>
                                 <td class="border border-gray-200 px-3 py-2 text-center">2025</td>
                                 <td class="border border-gray-200 px-3 py-2 text-center">
-                                    <a target="_blank" rel="noopener noreferrer" href="https://www.coursera.org/account/accomplishments/records/D4K779G6TGKV" class="text-blue-600 hover:underline">Chứng nhận<span style="color: red">*</span></a>
+                                    <a target="_blank" rel="noopener noreferrer"
+                                        href="https://www.coursera.org/account/accomplishments/records/D4K779G6TGKV"
+                                        class="text-blue-600 hover:underline"><span data-i18n="certLinkText">Chứng nhận</span><span style="color: red">*</span></a>
                                 </td>
                             </tr>
                             <tr class="hover:bg-gray-50">
@@ -270,7 +291,9 @@
                                 <td class="border border-gray-200 px-3 py-2">Google Project Management Professional Certificate</td>
                                 <td class="border border-gray-200 px-3 py-2 text-center">2024</td>
                                 <td class="border border-gray-200 px-3 py-2 text-center">
-                                    <a target="_blank" rel="noopener noreferrer" href="https://www.coursera.org/account/accomplishments/specialization/4A8QBEKEWVN3" class="text-blue-600 hover:underline">Chứng nhận<span style="color: red">*</span></a>
+                                    <a target="_blank" rel="noopener noreferrer"
+                                        href="https://www.coursera.org/account/accomplishments/specialization/4A8QBEKEWVN3"
+                                        class="text-blue-600 hover:underline"><span data-i18n="certLinkText">Chứng nhận</span><span style="color: red">*</span></a>
                                 </td>
                             </tr>
                             <tr class="hover:bg-gray-50">
@@ -279,7 +302,9 @@
                                 <td class="border border-gray-200 px-3 py-2">Google Cybersecurity Professional Certificate</td>
                                 <td class="border border-gray-200 px-3 py-2 text-center">2024</td>
                                 <td class="border border-gray-200 px-3 py-2 text-center">
-                                    <a target="_blank" rel="noopener noreferrer" href="https://www.coursera.org/account/accomplishments/specialization/X3LJNTR6B47C" class="text-blue-600 hover:underline">Chứng nhận<span style="color: red">*</span></a>
+                                    <a target="_blank" rel="noopener noreferrer"
+                                        href="https://www.coursera.org/account/accomplishments/specialization/X3LJNTR6B47C"
+                                        class="text-blue-600 hover:underline"><span data-i18n="certLinkText">Chứng nhận</span><span style="color: red">*</span></a>
                                 </td>
                             </tr>
                         </tbody>
@@ -288,6 +313,148 @@
             </section>
         </div>
     </div>
+
+    <script>
+        const translations = {
+            vi: {
+                docTitle: "Lý lịch (khoa học) - Trần Hữu Hiền",
+                pageTitle: "Lý lịch (khoa học)",
+                sec1Title: "I. Thông tin cá nhân",
+                labelName: "Họ và tên:",
+                valName: " Trần Hữu Hiền",
+                labelGender: "Giới tính:",
+                valGender: " Nam",
+                labelEthnicity: "Dân tộc:",
+                labelPhone: "Điện thoại:",
+                labelQualification: "Trình độ chuyên môn:",
+                valQualification: " Kỹ sư Công nghệ thông tin",
+                labelJobTitle: "Chức danh nghề nghiệp:",
+                valJobTitle: " Chuyên viên (Lập trình viên)",
+                labelOrg: "Cơ quan công tác:",
+                valOrg: " Trung tâm Công nghệ Phần mềm Trường Đại học Cần Thơ (CUSC)",
+                labelSocial: "Mạng xã hội:",
+                sec2Title: "II. Quá trình đào tạo",
+                edu1: "<b>Đại học (12/2018 - 12/2021):</b> Kỹ sư Công nghệ thông tin, tại Trường Đại học Cần Thơ.",
+                edu2: "<b>Cao đẳng (11/2015 - 09/2017):</b> Quản trị mạng, tại Trường Cao đẳng Nghề CNTT iSpace Cần Thơ.",
+                edu3: "<b>Đại học (2008 - 2012):</b> Tài chính Ngân hàng, tại Trường Đại học Cần Thơ.",
+                edu4: "<b>Trung học phổ thông (2005 - 2008):</b> Lớp 10 - Lớp 12, tại Trường THPT Hà Huy Giáp.",
+                sec3Title: "III. Quá trình công tác",
+                workColPeriod: "Từ tháng, năm đến tháng, năm",
+                workColOrg: "Đơn vị công tác",
+                workColRole: "Chức danh / Vị trí",
+                work1Org: "Hoạt động cá nhân",
+                work1Role: "Lao động tự do",
+                cuscName: "Trung tâm Công nghệ Phần mềm Trường Đại học Cần Thơ (CUSC)",
+                work2Role: "Chuyên viên Cao đẳng (Lập trình viên)",
+                work3Period: "12/2021 - nay",
+                work3Role: "Chuyên viên (Lập trình viên)",
+                sec4Title: "IV. Sở trường & Kinh nghiệm",
+                exp1Label: "Sở trường công tác:",
+                exp1Val: " Lập trình viên",
+                exp2Label: "Công việc đã làm lâu nhất:",
+                exp2Val: " Lập trình viên tại Trung tâm Công nghệ Phần mềm Trường Đại học Cần Thơ (từ 12/2017 đến nay)",
+                exp3Label: "Chuyên ngành đào tạo:",
+                exp3Val: " Công nghệ thông tin, Quản trị mạng",
+                sec5Title: "V. Chứng nhận / Chứng chỉ",
+                certColNo: "STT",
+                certColProvider: "Đơn vị đào tạo",
+                certColName: "Nội dung đào tạo",
+                certColDate: "Thời gian",
+                certColLink: "Chứng chỉ / Chứng nhận",
+                certLinkText: "Chứng nhận"
+            },
+            en: {
+                docTitle: "Curriculum Vitae - Tran Huu Hien",
+                pageTitle: "Curriculum Vitae",
+                sec1Title: "I. Personal Information",
+                labelName: "Full Name:",
+                valName: " Tran Huu Hien",
+                labelGender: "Gender:",
+                valGender: " Male",
+                labelEthnicity: "Ethnicity:",
+                labelPhone: "Phone:",
+                labelQualification: "Qualification:",
+                valQualification: " Bachelor of Engineering in Information Technology",
+                labelJobTitle: "Position:",
+                valJobTitle: " Specialist (Software Developer)",
+                labelOrg: "Organization:",
+                valOrg: " Can Tho University Software Center (CUSC)",
+                labelSocial: "Social Links:",
+                sec2Title: "II. Education",
+                edu1: "<b>University (12/2018 - 12/2021):</b> Information Technology Engineer, Can Tho University.",
+                edu2: "<b>College (11/2015 - 09/2017):</b> Network Administration, iSpace IT Vocational College Can Tho.",
+                edu3: "<b>University (2008 - 2012):</b> Finance and Banking, Can Tho University.",
+                edu4: "<b>High School (2005 - 2008):</b> Grades 10 - 12, Ha Huy Giap High School.",
+                sec3Title: "III. Work Experience",
+                workColPeriod: "Period",
+                workColOrg: "Organization",
+                workColRole: "Position / Role",
+                work1Org: "Self-employed",
+                work1Role: "Freelancer",
+                cuscName: "Can Tho University Software Center (CUSC)",
+                work2Role: "Junior Specialist (Software Developer)",
+                work3Period: "12/2021 - Present",
+                work3Role: "Specialist (Software Developer)",
+                sec4Title: "IV. Strengths & Experience",
+                exp1Label: "Core Strength:",
+                exp1Val: " Software Development",
+                exp2Label: "Longest-held Role:",
+                exp2Val: " Software Developer at Can Tho University Software Center (since 12/2017)",
+                exp3Label: "Fields of Study:",
+                exp3Val: " Information Technology, Network Administration",
+                sec5Title: "V. Certificates & Certifications",
+                certColNo: "No.",
+                certColProvider: "Provider",
+                certColName: "Program / Certificate",
+                certColDate: "Completed",
+                certColLink: "Credential",
+                certLinkText: "Certificate"
+            }
+        };
+
+        function setLanguage(lang) {
+            if (!translations[lang]) lang = "vi";
+            const t = translations[lang];
+
+            document.documentElement.lang = lang;
+            document.title = t.docTitle;
+
+            document.querySelectorAll("[data-i18n]").forEach((el) => {
+                const key = el.getAttribute("data-i18n");
+                if (t[key] !== undefined) el.textContent = t[key];
+            });
+
+            document.querySelectorAll("[data-i18n-html]").forEach((el) => {
+                const key = el.getAttribute("data-i18n-html");
+                if (t[key] !== undefined) el.innerHTML = t[key];
+            });
+
+            const btnVi = document.getElementById("btn-vi");
+            const btnEn = document.getElementById("btn-en");
+            if (lang === "en") {
+                btnEn.className = "px-2.5 py-1 rounded-md transition-colors bg-blue-600 text-white";
+                btnVi.className = "px-2.5 py-1 rounded-md transition-colors text-gray-600 hover:text-gray-900";
+            } else {
+                btnVi.className = "px-2.5 py-1 rounded-md transition-colors bg-blue-600 text-white";
+                btnEn.className = "px-2.5 py-1 rounded-md transition-colors text-gray-600 hover:text-gray-900";
+            }
+
+            try {
+                localStorage.setItem("cv_lang", lang);
+            } catch (e) {}
+        }
+
+        (function initLanguage() {
+            const params = new URLSearchParams(window.location.search);
+            const urlLang = params.get("lang");
+            let savedLang = null;
+            try {
+                savedLang = localStorage.getItem("cv_lang");
+            } catch (e) {}
+            const initial = (urlLang === "en" || urlLang === "vi") ? urlLang : (savedLang || "vi");
+            setLanguage(initial);
+        })();
+    </script>
 </body>
 
 </html>
