@@ -4,19 +4,15 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Lý lịch (khoa học) - Trần Hữu Hiền</title>
+    <title>Trần Hữu Hiền</title>
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
 
 <body class="bg-gray-100 antialiased">
     <div class="min-h-screen py-10 px-4">
         <div class="w-full bg-white shadow-lg rounded-xl px-8 py-10">
-            <!-- Tiêu đề chính -->
-            <header class="border-b pb-4 mb-6 flex flex-col sm:flex-row items-center justify-between gap-3">
-                <div class="hidden sm:block sm:w-24"></div>
-                <h1 data-i18n="pageTitle" class="text-2xl font-bold text-center tracking-wide uppercase">
-                    Lý lịch (khoa học)
-                </h1>
+            <!-- Thanh chuyển đổi ngôn ngữ -->
+            <div class="flex justify-end mb-4">
                 <div class="inline-flex rounded-lg border border-gray-200 bg-gray-50 p-0.5 text-xs font-semibold">
                     <button id="btn-vi" type="button" onclick="setLanguage('vi')"
                         class="px-2.5 py-1 rounded-md transition-colors bg-blue-600 text-white">
@@ -27,7 +23,7 @@
                         EN
                     </button>
                 </div>
-            </header>
+            </div>
 
             <!-- I. Thông tin cá nhân -->
             <section class="mb-8">
@@ -255,8 +251,7 @@
     <script>
         const translations = {
             vi: {
-                docTitle: "Lý lịch (khoa học) - Trần Hữu Hiền",
-                pageTitle: "Lý lịch (khoa học)",
+                docTitle: "Trần Hữu Hiền",
                 sec1Title: "I. Thông tin cá nhân",
                 labelName: "Họ và tên:",
                 valName: " Trần Hữu Hiền",
@@ -297,8 +292,7 @@
                 certLinkText: "Chứng nhận"
             },
             en: {
-                docTitle: "Curriculum Vitae - Tran Huu Hien",
-                pageTitle: "Curriculum Vitae",
+                docTitle: "Tran Huu Hien",
                 sec1Title: "I. Personal Information",
                 labelName: "Full Name:",
                 valName: " Tran Huu Hien",
